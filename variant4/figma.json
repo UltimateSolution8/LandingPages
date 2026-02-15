@@ -1,0 +1,386 @@
+{
+  "document": {
+    "id": "0:0",
+    "name": "Document",
+    "type": "DOCUMENT",
+    "children": [
+      {
+        "id": "0:1",
+        "name": "Page 1",
+        "type": "CANVAS",
+        "children": [
+          {
+            "id": "1:1",
+            "name": "Nav",
+            "type": "FRAME",
+            "absoluteBoundingBox": {
+              "x": 0,
+              "y": 0,
+              "width": 1440,
+              "height": 80
+            },
+            "fills": [
+              {
+                "type": "SOLID",
+                "color": {
+                  "r": 1,
+                  "g": 1,
+                  "b": 1,
+                  "a": 1
+                }
+              }
+            ],
+            "children": [
+              {
+                "id": "2:1",
+                "name": "Logo",
+                "type": "TEXT",
+                "absoluteBoundingBox": {
+                  "x": 72,
+                  "y": 24,
+                  "width": 120,
+                  "height": 32
+                },
+                "fills": [
+                  {
+                    "type": "SOLID",
+                    "color": {
+                      "r": 0,
+                      "g": 0,
+                      "b": 0,
+                      "a": 1
+                    }
+                  }
+                ],
+                "characters": "Userixly",
+                "style": {
+                  "fontFamily": "Inter",
+                  "fontPostScriptName": "Inter-Bold",
+                  "fontSize": 24,
+                  "fontWeight": 700
+                }
+              }
+            ]
+          },
+          {
+            "id": "1:2",
+            "name": "Hero",
+            "type": "FRAME",
+            "absoluteBoundingBox": {
+              "x": 0,
+              "y": 80,
+              "width": 1440,
+              "height": 600
+            },
+            "fills": [
+              {
+                "type": "SOLID",
+                "color": {
+                  "r": 1,
+                  "g": 1,
+                  "b": 1,
+                  "a": 1
+                }
+              }
+            ],
+            "children": [
+              {
+                "id": "2:2",
+                "name": "Icon",
+                "type": "FRAME",
+                "absoluteBoundingBox": {
+                  "x": 712,
+                  "y": 120,
+                  "width": 64,
+                  "height": 64
+                },
+                "fills": [
+                  {
+                    "type": "SOLID",
+                    "color": {
+                      "r": 0,
+                      "g": 0,
+                      "b": 0,
+                      "a": 0.8
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "2:3",
+                "name": "Headline",
+                "type": "TEXT",
+                "absoluteBoundingBox": {
+                  "x": 200,
+                  "y": 200,
+                  "width": 1040,
+                  "height": 100
+                },
+                "fills": [
+                  {
+                    "type": "SOLID",
+                    "color": {
+                      "r": 0,
+                      "g": 0,
+                      "b": 0,
+                      "a": 1
+                    }
+                  }
+                ],
+                "characters": "Transform Your Business",
+                "style": {
+                  "fontFamily": "Inter",
+                  "fontPostScriptName": "Inter-Bold",
+                  "fontSize": 64,
+                  "fontWeight": 700
+                }
+              },
+              {
+                "id": "2:4",
+                "name": "Subtext",
+                "type": "TEXT",
+                "absoluteBoundingBox": {
+                  "x": 400,
+                  "y": 320,
+                  "width": 640,
+                  "height": 40
+                },
+                "fills": [
+                  {
+                    "type": "SOLID",
+                    "color": {
+                      "r": 0.4,
+                      "g": 0.4,
+                      "b": 0.4,
+                      "a": 1
+                    }
+                  }
+                ],
+                "characters": "Streamline operations, boost productivity...",
+                "style": {
+                  "fontFamily": "Inter",
+                  "fontPostScriptName": "Inter-Regular",
+                  "fontSize": 18,
+                  "fontWeight": 400
+                }
+              },
+              {
+                "id": "2:5",
+                "name": "CTA",
+                "type": "FRAME",
+                "absoluteBoundingBox": {
+                  "x": 600,
+                  "y": 400,
+                  "width": 240,
+                  "height": 80
+                },
+                "fills": [
+                  {
+                    "type": "SOLID",
+                    "color": {
+                      "r": 0,
+                      "g": 0,
+                      "b": 0,
+                      "a": 1
+                    }
+                  }
+                ],
+                "cornerRadius": 8,
+                "children": [
+                  {
+                    "id": "3:1",
+                    "name": "Get Started",
+                    "type": "TEXT",
+                    "absoluteBoundingBox": {
+                      "x": 650,
+                      "y": 420,
+                      "width": 140,
+                      "height": 40
+                    },
+                    "fills": [
+                      {
+                        "type": "SOLID",
+                        "color": {
+                          "r": 1,
+                          "g": 1,
+                          "b": 1,
+                          "a": 1
+                        }
+                      }
+                    ],
+                    "characters": "Get Started",
+                    "style": {
+                      "fontFamily": "Inter",
+                      "fontPostScriptName": "Inter-SemiBold",
+                      "fontSize": 20,
+                      "fontWeight": 600
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "1:3",
+            "name": "Features",
+            "type": "FRAME",
+            "absoluteBoundingBox": {
+              "x": 0,
+              "y": 680,
+              "width": 1440,
+              "height": 400
+            },
+            "fills": [
+              {
+                "type": "SOLID",
+                "color": {
+                  "r": 0.97,
+                  "g": 0.98,
+                  "b": 0.99,
+                  "a": 1
+                }
+              }
+            ],
+            "children": [
+              {
+                "id": "2:6",
+                "name": "Features Title",
+                "type": "TEXT",
+                "absoluteBoundingBox": {
+                  "x": 72,
+                  "y": 720,
+                  "width": 200,
+                  "height": 60
+                },
+                "fills": [
+                  {
+                    "type": "SOLID",
+                    "color": {
+                      "r": 0.1,
+                      "g": 0.1,
+                      "b": 0.1,
+                      "a": 1
+                    }
+                  }
+                ],
+                "characters": "Features",
+                "style": {
+                  "fontFamily": "Inter",
+                  "fontPostScriptName": "Inter-Bold",
+                  "fontSize": 48,
+                  "fontWeight": 700
+                }
+              }
+            ]
+          },
+          {
+            "id": "1:4",
+            "name": "Pricing",
+            "type": "FRAME",
+            "absoluteBoundingBox": {
+              "x": 0,
+              "y": 1080,
+              "width": 1440,
+              "height": 600
+            },
+            "fills": [
+              {
+                "type": "SOLID",
+                "color": {
+                  "r": 1,
+                  "g": 1,
+                  "b": 1,
+                  "a": 1
+                }
+              }
+            ],
+            "children": [
+              {
+                "id": "2:7",
+                "name": "Pricing Title",
+                "type": "TEXT",
+                "absoluteBoundingBox": {
+                  "x": 72,
+                  "y": 1120,
+                  "width": 300,
+                  "height": 60
+                },
+                "fills": [
+                  {
+                    "type": "SOLID",
+                    "color": {
+                      "r": 0.1,
+                      "g": 0.1,
+                      "b": 0.1,
+                      "a": 1
+                    }
+                  }
+                ],
+                "characters": "Choose Your Plan",
+                "style": {
+                  "fontFamily": "Inter",
+                  "fontPostScriptName": "Inter-Bold",
+                  "fontSize": 48,
+                  "fontWeight": 700
+                }
+              }
+            ]
+          },
+          {
+            "id": "1:5",
+            "name": "Footer",
+            "type": "FRAME",
+            "absoluteBoundingBox": {
+              "x": 0,
+              "y": 1680,
+              "width": 1440,
+              "height": 300
+            },
+            "fills": [
+              {
+                "type": "SOLID",
+                "color": {
+                  "r": 0.1,
+                  "g": 0.1,
+                  "b": 0.1,
+                  "a": 1
+                }
+              }
+            ],
+            "children": [
+              {
+                "id": "2:8",
+                "name": "Footer Text",
+                "type": "TEXT",
+                "absoluteBoundingBox": {
+                  "x": 72,
+                  "y": 1720,
+                  "width": 200,
+                  "height": 24
+                },
+                "fills": [
+                  {
+                    "type": "SOLID",
+                    "color": {
+                      "r": 0.6,
+                      "g": 0.6,
+                      "b": 0.6,
+                      "a": 1
+                    }
+                  }
+                ],
+                "characters": "© 2023 Userixly. All rights reserved.",
+                "style": {
+                  "fontFamily": "Inter",
+                  "fontPostScriptName": "Inter-Regular",
+                  "fontSize": 16,
+                  "fontWeight": 400
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,392 @@
+{
+  "document": {
+    "id": "0:0",
+    "name": "Document",
+    "type": "DOCUMENT",
+    "children": [
+      {
+        "id": "0:1",
+        "name": "Page 1",
+        "type": "CANVAS",
+        "children": [
+          {
+            "id": "1:1",
+            "name": "Nav",
+            "type": "FRAME",
+            "absoluteBoundingBox": {
+              "x": 0,
+              "y": 0,
+              "width": 1440,
+              "height": 80
+            },
+            "fills": [
+              {
+                "type": "SOLID",
+                "color": {
+                  "r": 1,
+                  "g": 1,
+                  "b": 1,
+                  "a": 1
+                }
+              }
+            ],
+            "children": [
+              {
+                "id": "2:1",
+                "name": "Logo",
+                "type": "TEXT",
+                "absoluteBoundingBox": {
+                  "x": 72,
+                  "y": 24,
+                  "width": 120,
+                  "height": 32
+                },
+                "fills": [
+                  {
+                    "type": "SOLID",
+                    "color": {
+                      "r": 0.1,
+                      "g": 0.1,
+                      "b": 0.1,
+                      "a": 1
+                    }
+                  }
+                ],
+                "characters": "Userixly",
+                "style": {
+                  "fontFamily": "Inter",
+                  "fontPostScriptName": "Inter-Bold",
+                  "fontSize": 24,
+                  "fontWeight": 700
+                }
+              }
+            ]
+          },
+          {
+            "id": "1:2",
+            "name": "KPI",
+            "type": "FRAME",
+            "absoluteBoundingBox": {
+              "x": 0,
+              "y": 80,
+              "width": 1440,
+              "height": 120
+            },
+            "fills": [
+              {
+                "type": "SOLID",
+                "color": {
+                  "r": 0.23,
+                  "g": 0.51,
+                  "b": 0.96,
+                  "a": 1
+                }
+              }
+            ],
+            "children": [
+              {
+                "id": "2:2",
+                "name": "10M+",
+                "type": "TEXT",
+                "absoluteBoundingBox": {
+                  "x": 72,
+                  "y": 100,
+                  "width": 100,
+                  "height": 40
+                },
+                "fills": [
+                  {
+                    "type": "SOLID",
+                    "color": {
+                      "r": 1,
+                      "g": 1,
+                      "b": 1,
+                      "a": 1
+                    }
+                  }
+                ],
+                "characters": "10M+",
+                "style": {
+                  "fontFamily": "Inter",
+                  "fontPostScriptName": "Inter-Bold",
+                  "fontSize": 32,
+                  "fontWeight": 700
+                }
+              },
+              {
+                "id": "2:3",
+                "name": "Active Users",
+                "type": "TEXT",
+                "absoluteBoundingBox": {
+                  "x": 72,
+                  "y": 140,
+                  "width": 100,
+                  "height": 20
+                },
+                "fills": [
+                  {
+                    "type": "SOLID",
+                    "color": {
+                      "r": 1,
+                      "g": 1,
+                      "b": 1,
+                      "a": 0.9
+                    }
+                  }
+                ],
+                "characters": "Active Users",
+                "style": {
+                  "fontFamily": "Inter",
+                  "fontPostScriptName": "Inter-Regular",
+                  "fontSize": 14,
+                  "fontWeight": 400
+                }
+              }
+            ]
+          },
+          {
+            "id": "1:3",
+            "name": "Hero",
+            "type": "FRAME",
+            "absoluteBoundingBox": {
+              "x": 0,
+              "y": 200,
+              "width": 1440,
+              "height": 400
+            },
+            "fills": [
+              {
+                "type": "SOLID",
+                "color": {
+                  "r": 1,
+                  "g": 1,
+                  "b": 1,
+                  "a": 1
+                }
+              }
+            ],
+            "children": [
+              {
+                "id": "2:4",
+                "name": "Headline",
+                "type": "TEXT",
+                "absoluteBoundingBox": {
+                  "x": 72,
+                  "y": 240,
+                  "width": 800,
+                  "height": 80
+                },
+                "fills": [
+                  {
+                    "type": "SOLID",
+                    "color": {
+                      "r": 0.1,
+                      "g": 0.1,
+                      "b": 0.1,
+                      "a": 1
+                    }
+                  }
+                ],
+                "characters": "Empower Your Team with Data-Driven Insights",
+                "style": {
+                  "fontFamily": "Inter",
+                  "fontPostScriptName": "Inter-Bold",
+                  "fontSize": 48,
+                  "fontWeight": 700
+                }
+              },
+              {
+                "id": "2:5",
+                "name": "Subtext",
+                "type": "TEXT",
+                "absoluteBoundingBox": {
+                  "x": 72,
+                  "y": 340,
+                  "width": 600,
+                  "height": 40
+                },
+                "fills": [
+                  {
+                    "type": "SOLID",
+                    "color": {
+                      "r": 0.4,
+                      "g": 0.4,
+                      "b": 0.4,
+                      "a": 1
+                    }
+                  }
+                ],
+                "characters": "Unlock the power of analytics to make informed decisions...",
+                "style": {
+                  "fontFamily": "Inter",
+                  "fontPostScriptName": "Inter-Regular",
+                  "fontSize": 18,
+                  "fontWeight": 400
+                }
+              }
+            ]
+          },
+          {
+            "id": "1:4",
+            "name": "Features",
+            "type": "FRAME",
+            "absoluteBoundingBox": {
+              "x": 0,
+              "y": 600,
+              "width": 1440,
+              "height": 400
+            },
+            "fills": [
+              {
+                "type": "SOLID",
+                "color": {
+                  "r": 0.96,
+                  "g": 0.96,
+                  "b": 0.96,
+                  "a": 1
+                }
+              }
+            ],
+            "children": [
+              {
+                "id": "2:6",
+                "name": "Features Title",
+                "type": "TEXT",
+                "absoluteBoundingBox": {
+                  "x": 72,
+                  "y": 640,
+                  "width": 200,
+                  "height": 60
+                },
+                "fills": [
+                  {
+                    "type": "SOLID",
+                    "color": {
+                      "r": 0.1,
+                      "g": 0.1,
+                      "b": 0.1,
+                      "a": 1
+                    }
+                  }
+                ],
+                "characters": "Features",
+                "style": {
+                  "fontFamily": "Inter",
+                  "fontPostScriptName": "Inter-Bold",
+                  "fontSize": 48,
+                  "fontWeight": 700
+                }
+              }
+            ]
+          },
+          {
+            "id": "1:5",
+            "name": "Pricing",
+            "type": "FRAME",
+            "absoluteBoundingBox": {
+              "x": 0,
+              "y": 1000,
+              "width": 1440,
+              "height": 600
+            },
+            "fills": [
+              {
+                "type": "SOLID",
+                "color": {
+                  "r": 1,
+                  "g": 1,
+                  "b": 1,
+                  "a": 1
+                }
+              }
+            ],
+            "children": [
+              {
+                "id": "2:7",
+                "name": "Pricing Title",
+                "type": "TEXT",
+                "absoluteBoundingBox": {
+                  "x": 72,
+                  "y": 1040,
+                  "width": 300,
+                  "height": 60
+                },
+                "fills": [
+                  {
+                    "type": "SOLID",
+                    "color": {
+                      "r": 0.1,
+                      "g": 0.1,
+                      "b": 0.1,
+                      "a": 1
+                    }
+                  }
+                ],
+                "characters": "Choose Your Plan",
+                "style": {
+                  "fontFamily": "Inter",
+                  "fontPostScriptName": "Inter-Bold",
+                  "fontSize": 48,
+                  "fontWeight": 700
+                }
+              }
+            ]
+          },
+          {
+            "id": "1:6",
+            "name": "Footer",
+            "type": "FRAME",
+            "absoluteBoundingBox": {
+              "x": 0,
+              "y": 1600,
+              "width": 1440,
+              "height": 300
+            },
+            "fills": [
+              {
+                "type": "SOLID",
+                "color": {
+                  "r": 0.1,
+                  "g": 0.1,
+                  "b": 0.1,
+                  "a": 1
+                }
+              }
+            ],
+            "children": [
+              {
+                "id": "2:8",
+                "name": "Footer Text",
+                "type": "TEXT",
+                "absoluteBoundingBox": {
+                  "x": 72,
+                  "y": 1640,
+                  "width": 200,
+                  "height": 24
+                },
+                "fills": [
+                  {
+                    "type": "SOLID",
+                    "color": {
+                      "r": 0.6,
+                      "g": 0.6,
+                      "b": 0.6,
+                      "a": 1
+                    }
+                  }
+                ],
+                "characters": "© 2023 Userixly. All rights reserved.",
+                "style": {
+                  "fontFamily": "Inter",
+                  "fontPostScriptName": "Inter-Regular",
+                  "fontSize": 16,
+                  "fontWeight": 400
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
